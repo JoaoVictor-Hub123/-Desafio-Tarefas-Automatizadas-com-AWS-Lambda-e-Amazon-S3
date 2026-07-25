@@ -1,4 +1,4 @@
-# Desafio-Terraform-AWS
+# Tarefas Automatizadas com AWS Lambda e Amazon S3
 
 ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
 ![AWS Lambda](https://img.shields.io/badge/AWS_Lambda-FF9900?style=for-the-badge&logo=aws-lambda&logoColor=white)
